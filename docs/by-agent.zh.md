@@ -1223,7 +1223,7 @@
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-12-11</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.7k<br><sub>2026-12-09</sub> |
 | **[Fast Anything](https://github.com/EL4CTEO/fast-anything)** | `Plugin` | 性能分析与热点加速插件：定位 Python/Node/Ruby 慢热点，自动移植为 Rust FFI 并验证行为一致。 | `Claude Code` `Codex` | — | ⭐ 7.4k<br><sub>2026-12-13</sub> |
-| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | — | ⭐ 7.4k<br><sub>2026-12-10</sub> |
+| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | 🔴 0/100 | ⭐ 7.4k<br><sub>2026-12-10</sub> |
 | **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.3k<br><sub>2026-12-11</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[pstack Skills](https://github.com/backnotprop/pstack)** | `Skill` | 面向严谨 AI 辅助软件工程的 pstack 技能与工作流规范，适配 Claude Code、Codex 与 Cursor。 | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 7.1k<br><sub>2026-12-13</sub> |
@@ -2470,7 +2470,7 @@
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-12-11</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.7k<br><sub>2026-12-09</sub> |
 | **[Fast Anything](https://github.com/EL4CTEO/fast-anything)** | `Plugin` | 性能分析与热点加速插件：定位 Python/Node/Ruby 慢热点，自动移植为 Rust FFI 并验证行为一致。 | `Claude Code` `Codex` | — | ⭐ 7.4k<br><sub>2026-12-13</sub> |
-| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | — | ⭐ 7.4k<br><sub>2026-12-10</sub> |
+| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | 🔴 0/100 | ⭐ 7.4k<br><sub>2026-12-10</sub> |
 | **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.3k<br><sub>2026-12-11</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[pstack Skills](https://github.com/backnotprop/pstack)** | `Skill` | 面向严谨 AI 辅助软件工程的 pstack 技能与工作流规范，适配 Claude Code、Codex 与 Cursor。 | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 7.1k<br><sub>2026-12-13</sub> |
@@ -3506,7 +3506,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-12-11</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.7k<br><sub>2026-12-09</sub> |
-| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | — | ⭐ 7.4k<br><sub>2026-12-10</sub> |
+| **[Blender Skills](https://github.com/arjun988/blender-skills)** | `Skill` | 包含 94 项 Blender 专项技能的合集，结合 MCP 打通从灰模搭建到游戏引擎导出的 3D 制作管线。 | `Claude Code` `Cursor` `Codex` | 🔴 0/100 | ⭐ 7.4k<br><sub>2026-12-10</sub> |
 | **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.3k<br><sub>2026-12-11</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[pstack Skills](https://github.com/backnotprop/pstack)** | `Skill` | 面向严谨 AI 辅助软件工程的 pstack 技能与工作流规范，适配 Claude Code、Codex 与 Cursor。 | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 7.1k<br><sub>2026-12-13</sub> |
